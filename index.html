@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GoldenDriver - Location de voitures premium</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+  <!-- Header -->
+  <header id="header" class="flex justify-between items-center p-2 bg-gray-900 text-white relative shadow-lg">
+    <div><img class="absolute top-[-22px] w-[170px] h-auto rounded-full" src="ChatGPT Image 5 févr. 2026, 03_51_55.png" alt="Logo GoldenDriver"></div>
+    <nav class="hidden md:block">
+      <div class="flex gap-8 text-lg font-semibold">
+        <a class="p-2 rounded-lg transition-all hover:text-white hover:bg-yellow-600 duration-500" href="#header">Accueil</a>
+        <a class="p-2 rounded-lg transition-all hover:text-white hover:bg-yellow-600 duration-500" href="#flotte">Flotte</a>
+        <a class="p-2 rounded-lg transition-all hover:text-white hover:bg-yellow-600 duration-500" href="#footer">Contact</a>
+      </div>
+    </nav>
+
+    <div class="mr-2 flex md:hidden">
+      <button type="button" class="items-center inline-flex justify-center p-2 bg-white text-gray-900 hover:bg-gray-200 rounded-md" aria-controls="mobile-menu" aria-expanded="false" id="menu-button">
+        <i class="fa fa-bars h-5 w-5 menu-icon"></i>
+        <i class="fa fa-times h-5 w-5 close-icon hidden"></i>
+      </button>
+    </div>
+
+    <div class="md:hidden hidden absolute top-full left-0 w-full bg-gray-900 z-50" id="mobile-menu">
+      <div class="px-2 pt-2 pb-3 space-y-3 sm:px-3">
+        <a href="#header" class="hover:bg-yellow-600 hover:text-white block px-3 py-2 rounded-md text-base font-medium">Accueil</a>
+        <a href="#flotte" class="hover:bg-yellow-600 hover:text-white block px-3 py-2 rounded-md text-base font-medium">Flotte</a>
+        <a href="#footer" class="hover:bg-yellow-600 hover:text-white block px-3 py-2 rounded-md text-base font-medium">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Landing Page -->
+  <section class="relative h-screen flex justify-center items-center " style="background-image: url('https://images.pexels.com/photos/358070/pexels-photo-358070.jpeg?auto=compress&cs=tinysrgb&w=1200');background-attachment: fixed;background-size: cover;background-position: center;">
+    <div class="absolute inset-0 bg-black/60"></div>
+    <div class="relative text-center p-6">
+      <h1 class="text-5xl md:text-6xl font-bold text-white mb-3">GoldenDriver Premium</h1>
+      <p class="text-xl md:text-2xl mb-8 text-white">Louez les voitures les plus prestigieuses pour vos voyages et événements</p>
+      <a href="#flotte" class="px-8 py-4 bg-yellow-600 hover:bg-yellow-700 text-white font-semibold rounded-full transition animate-pulse">Voir la flotte</a>
+    </div>
+  </section>
+
+  <!-- Flotte -->
+  <section class="text-center py-10 bg-gray-100">
+    <h2 class="text-4xl font-bold text-gray-900 mb-4 uppercase">Notre Flotte</h2>
+    <p class="text-gray-600 text-lg mb-10">Des véhicules luxueux pour tous vos besoins, du sport au confort ultime.</p>
+  </section>
+
+  <section id="flotte"  class="w-full max-w-[1400px] m-auto p-4">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+      <!-- Carte voiture 1 -->
+      <div class="relative bg-white rounded-xl overflow-hidden shadow-2xl transform transition-all hover:-translate-y-3">
+        <img src="https://images.pexels.com/photos/358070/pexels-photo-358070.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Ferrari Roma" class="w-full h-64 object-cover">
+        <div class="p-6">
+          <h2 class="font-bold text-2xl mb-2 text-gray-900">Ferrari Roma</h2>
+          <p class="text-gray-500 mb-4">Une sportive élégante et puissante pour une expérience de conduite inoubliable.</p>
+          <button type="button" class="px-5 py-3 bg-yellow-600 hover:bg-yellow-700 text-white rounded-full transition font-semibold">Réserver</button>
+        </div>
+        <div class="absolute top-3 right-3 bg-yellow-600 text-white px-3 py-1 rounded-lg font-bold text-lg">500€/jour</div>
+      </div>
+
+      <!-- Carte voiture 2 -->
+      <div class="relative bg-white rounded-xl overflow-hidden shadow-2xl transform transition-all hover:-translate-y-3">
+        <img src="https://images.pexels.com/photos/1149831/pexels-photo-1149831.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Lamborghini Huracan" class="w-full h-64 object-cover">
+        <div class="p-6">
+          <h2 class="font-bold text-2xl mb-2 text-gray-900">Lamborghini Huracan</h2>
+          <p class="text-gray-500 mb-4">Pour les amateurs de sensations fortes, luxe et performance au maximum.</p>
+          <button type="button" class="px-5 py-3 bg-yellow-600 hover:bg-yellow-700 text-white rounded-full transition font-semibold">Réserver</button>
+        </div>
+        <div class="absolute top-3 right-3 bg-yellow-600 text-white px-3 py-1 rounded-lg font-bold text-lg">650€/jour</div>
+      </div>
+
+      <!-- Carte voiture 3 -->
+      <div class="relative bg-white rounded-xl overflow-hidden shadow-2xl transform transition-all hover:-translate-y-3">
+        <img src="https://images.pexels.com/photos/110844/pexels-photo-110844.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Bentley Continental" class="w-full h-64 object-cover">
+        <div class="p-6">
+          <h2 class="font-bold text-2xl mb-2 text-gray-900">Bentley Continental</h2>
+          <p class="text-gray-500 mb-4">Confort et prestige pour vos déplacements haut de gamme.</p>
+          <button type="button" class="px-5 py-3 bg-yellow-600 hover:bg-yellow-700 text-white rounded-full transition font-semibold">Réserver</button>
+        </div>
+        <div class="absolute top-3 right-3 bg-yellow-600 text-white px-3 py-1 rounded-lg font-bold text-lg">700€/jour</div>
+      </div>
+
+      <!-- Carte voiture 4 -->
+      <div class="relative bg-white rounded-xl overflow-hidden shadow-2xl transform transition-all hover:-translate-y-3">
+        <img src="https://images.pexels.com/photos/210019/pexels-photo-210019.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Mercedes AMG" class="w-full h-64 object-cover">
+        <div class="p-6">
+          <h2 class="font-bold text-2xl mb-2 text-gray-900">Mercedes AMG</h2>
+          <p class="text-gray-500 mb-4">Puissance et style, pour les conducteurs exigeants.</p>
+          <button type="button" class="px-5 py-3 bg-yellow-600 hover:bg-yellow-700 text-white rounded-full transition font-semibold">Réserver</button>
+        </div>
+        <div class="absolute top-3 right-3 bg-yellow-600 text-white px-3 py-1 rounded-lg font-bold text-lg">600€/jour</div>
+      </div>
+      <!-- Carte voiture 5 -->
+      <div class="relative bg-white rounded-xl overflow-hidden shadow-2xl transform transition-all hover:-translate-y-3">
+        <img src="https://images.pexels.com/photos/358070/pexels-photo-358070.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Porsche 911" class="w-full h-64 object-cover">
+        <div class="p-6">
+          <h2 class="font-bold text-2xl mb-2 text-gray-900">Porsche 911</h2>
+          <p class="text-gray-500 mb-4">La légende sportive, luxe et performance réunis pour vos déplacements.</p>
+          <button type="button" class="px-5 py-3 bg-yellow-600 hover:bg-yellow-700 text-white rounded-full transition font-semibold">Réserver</button>
+        </div>
+        <div class="absolute top-3 right-3 bg-yellow-600 text-white px-3 py-1 rounded-lg font-bold text-lg">550€/jour</div>
+      </div>
+
+      <!-- Carte voiture 6 -->
+      <div class="relative bg-white rounded-xl overflow-hidden shadow-2xl transform transition-all hover:-translate-y-3">
+        <img src="https://images.pexels.com/photos/1149831/pexels-photo-1149831.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Rolls Royce Ghost" class="w-full h-64 object-cover">
+        <div class="p-6">
+          <h2 class="font-bold text-2xl mb-2 text-gray-900">Rolls Royce Ghost</h2>
+          <p class="text-gray-500 mb-4">Luxe ultime, prestige et élégance sur route pour une expérience inoubliable.</p>
+          <button type="button" class="px-5 py-3 bg-yellow-600 hover:bg-yellow-700 text-white rounded-full transition font-semibold">Réserver</button>
+        </div>
+        <div class="absolute top-3 right-3 bg-yellow-600 text-white px-3 py-1 rounded-lg font-bold text-lg">900€/jour</div>
+      </div>
+
+      <!-- Carte voiture 7 -->
+      <div class="relative bg-white rounded-xl overflow-hidden shadow-2xl transform transition-all hover:-translate-y-3">
+        <img src="https://images.pexels.com/photos/358070/pexels-photo-358070.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Maserati Ghibli" class="w-full h-64 object-cover">
+        <div class="p-6">
+          <h2 class="font-bold text-2xl mb-2 text-gray-900">Maserati Ghibli</h2>
+          <p class="text-gray-500 mb-4">Une sportive italienne élégante pour des trajets alliant style et performance.</p>
+          <button type="button" class="px-5 py-3 bg-yellow-600 hover:bg-yellow-700 text-white rounded-full transition font-semibold">Réserver</button>
+        </div>
+        <div class="absolute top-3 right-3 bg-yellow-600 text-white px-3 py-1 rounded-lg font-bold text-lg">580€/jour</div>
+      </div>
+
+      <!-- Carte voiture 8 -->
+      <div class="relative bg-white rounded-xl overflow-hidden shadow-2xl transform transition-all hover:-translate-y-3">
+        <img src="https://images.pexels.com/photos/210019/pexels-photo-210019.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Audi R8" class="w-full h-64 object-cover">
+        <div class="p-6">
+          <h2 class="font-bold text-2xl mb-2 text-gray-900">Audi R8</h2>
+          <p class="text-gray-500 mb-4">L’alliance parfaite de technologie et design pour une conduite sportive et raffinée.</p>
+          <button type="button" class="px-5 py-3 bg-yellow-600 hover:bg-yellow-700 text-white rounded-full transition font-semibold">Réserver</button>
+        </div>
+        <div class="absolute top-3 right-3 bg-yellow-600 text-white px-3 py-1 rounded-lg font-bold text-lg">620€/jour</div>
+      </div>
+
+      <!-- Carte voiture 9 -->
+      <div class="relative bg-white rounded-xl overflow-hidden shadow-2xl transform transition-all hover:-translate-y-3">
+        <img src="https://images.pexels.com/photos/1149831/pexels-photo-1149831.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Jaguar F-Type" class="w-full h-64 object-cover">
+        <div class="p-6">
+          <h2 class="font-bold text-2xl mb-2 text-gray-900">Jaguar F-Type</h2>
+          <p class="text-gray-500 mb-4">Sportivité et élégance britannique pour les amateurs de sensations uniques.</p>
+          <button type="button" class="px-5 py-3 bg-yellow-600 hover:bg-yellow-700 text-white rounded-full transition font-semibold">Réserver</button>
+        </div>
+        <div class="absolute top-3 right-3 bg-yellow-600 text-white px-3 py-1 rounded-lg font-bold text-lg">600€/jour</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- À propos -->
+  <section class="bg-gray-900 text-white py-16">
+    <div class="container mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+      <div class="order-1">
+        <img src="https://images.pexels.com/photos/358070/pexels-photo-358070.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Flotte premium" class="w-full h-auto rounded-lg shadow-xl">
+      </div>
+      <div class="order-2">
+        <h2 class="text-4xl font-bold text-yellow-500 mb-6 uppercase">Qui sommes-nous ?</h2>
+        <p class="mb-4 text-lg">GoldenDriver propose une flotte de voitures premium, soigneusement sélectionnées pour vos déplacements et événements exclusifs.</p>
+        <p class="mb-4 text-lg">Réservation rapide et simple, véhicules impeccables, et service client disponible 24/7.</p>
+        <p class="mb-6 text-lg">Avec GoldenDriver, profitez d’une expérience de conduite luxueuse et inoubliable.</p>
+        <button class="px-8 py-4 bg-yellow-500 hover:bg-yellow-600 text-white font-semibold rounded-full transition animate-pulse">En savoir plus</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="bg-gray-100 py-16">
+    <div class="container mx-auto px-6 max-w-2xl">
+      <h2 class="text-3xl font-bold text-gray-900 mb-6 text-center">Contactez-nous</h2>
+      <p class="text-gray-600 mb-10 text-center text-lg">Pour toute réservation ou information, envoyez-nous un message et nous vous répondrons rapidement.</p>
+      <form class="bg-white shadow-2xl rounded-xl p-8 space-y-6" action="">
+        <div>
+          <label for="name" class="block text-gray-700 font-semibold mb-2">Nom</label>
+          <input type="text" id="name" name="name" placeholder="Votre nom" class="w-full px-5 py-4 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-yellow-500" required>
+        </div>
+        <div>
+          <label for="email" class="block text-gray-700 font-semibold mb-2">Email</label>
+          <input type="email" id="email" name="email" placeholder="Votre email" class="w-full px-5 py-4 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-yellow-500" required>
+        </div>
+        <div>
+          <label for="message" class="block text-gray-700 font-semibold mb-2">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Votre message..." class="w-full px-5 py-4 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-yellow-500" required></textarea>
+        </div>
+        <div class="text-center">
+          <button type="submit" class="px-8 py-4 bg-yellow-600 hover:bg-yellow-700 text-white font-semibold rounded-full transition">Envoyer</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="footer" class="bg-gray-900 text-white py-5">
+    <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div>
+        <h3 class="text-xl font-bold mb-4">À propos</h3>
+        <p class="text-gray-300">GoldenDriver vous offre une expérience premium avec des voitures haut de gamme et un service client irréprochable.</p>
+      </div>
+      <div>
+        <h3 class="text-xl font-bold mb-4">Liens rapides</h3>
+        <ul class="space-y-2">
+          <li><a href="#" class="hover:text-yellow-500 transition">Accueil</a></li>
+          <li><a href="#" class="hover:text-yellow-500 transition">Flotte</a></li>
+          <li><a href="#" class="hover:text-yellow-500 transition">À propos</a></li>
+          <li><a href="#" class="hover:text-yellow-500 transition">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="text-xl font-bold mb-4">Contact</h3>
+        <p class="text-gray-300 mb-2">Email: moayekadio08@gmail.com</p>
+        <p class="text-gray-300 mb-4">Téléphone: +225 05 56 39 03 59</p>
+        <div class="flex gap-4 mt-2">
+          <a href="#" class="hover:text-yellow-500 transition"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="hover:text-yellow-500 transition"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="hover:text-yellow-500 transition"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="hover:text-yellow-500 transition"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="mt-10 border-t border-gray-700 pt-4 text-center text-gray-300 text-sm">
+      &copy; 2026 GoldenDriver. Tous droits réservés.
+    </div>
+  </footer>
+
+  <!-- Script menu mobile -->
+  <script>
+    const menuButton = document.getElementById('menu-button');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const mobileIcon = document.querySelector('.menu-icon');
+    const closeIcon = document.querySelector('.close-icon');
+
+    menuButton.addEventListener('click', () => {
+        const isExpanded = menuButton.getAttribute('aria-expanded') === 'true';
+        menuButton.setAttribute("aria-expanded", !isExpanded);
+        mobileMenu.classList.toggle('hidden');
+        mobileIcon.classList.toggle('hidden');
+        closeIcon.classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>
